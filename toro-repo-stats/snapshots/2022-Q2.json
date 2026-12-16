@@ -1,0 +1,1180 @@
+{
+  "projects": [
+    {
+      "number": "L29-3186",
+      "customer": "Hollbruck Stahl AG",
+      "title": "Carrier onboarding",
+      "contact": "Osvald Oastler",
+      "office": "Brackwede Süd",
+      "budget_days": 106
+    },
+    {
+      "number": "T86-2787",
+      "customer": "Kastorra Foods Ltd.",
+      "title": "Network design",
+      "contact": "Sanna Pfeilhauer",
+      "office": "Brackwede Süd",
+      "budget_days": 240
+    },
+    {
+      "number": "M66-5378",
+      "customer": "Zephandra Textiles S.A.",
+      "title": "Inventory targets",
+      "contact": "Talia Zornbach",
+      "office": "Lindenau",
+      "budget_days": 166
+    },
+    {
+      "number": "T69-1051",
+      "customer": "Kastorra Foods Ltd.",
+      "title": "Freight cost audit",
+      "contact": "Mirela Eschweig",
+      "office": "Brackwede Süd",
+      "budget_days": 195
+    },
+    {
+      "number": "L79-6518",
+      "customer": "Kastorra Foods Ltd.",
+      "title": "Transport tender",
+      "contact": "Liora Eschweig",
+      "office": "Port Maren",
+      "budget_days": 220
+    },
+    {
+      "number": "T16-5646",
+      "customer": "Marquendo Elektronik GmbH",
+      "title": "Network design",
+      "contact": "Dario Vandermolt",
+      "office": "Port Maren",
+      "budget_days": 97
+    },
+    {
+      "number": "T63-1387",
+      "customer": "Hollbruck Stahl AG",
+      "title": "Freight cost audit",
+      "contact": "Talia Belmarre",
+      "office": "Brackwede Süd",
+      "budget_days": 126
+    },
+    {
+      "number": "K13-3296",
+      "customer": "Oskandt Maschinenbau GmbH",
+      "title": "Transport tender",
+      "contact": "Sanna Zornbach",
+      "office": "Brackwede Süd",
+      "budget_days": 176
+    },
+    {
+      "number": "T21-1843",
+      "customer": "Hollbruck Stahl AG",
+      "title": "Transport tender",
+      "contact": "Corvin Quistorf",
+      "office": "Brackwede Süd",
+      "budget_days": 152
+    },
+    {
+      "number": "K43-5007",
+      "customer": "Brellwig Automotive Inc.",
+      "title": "Packaging study",
+      "contact": "Sanna Corvanti",
+      "office": "Lindenau",
+      "budget_days": 202
+    },
+    {
+      "number": "T15-8960",
+      "customer": "Trivanta Retail Group",
+      "title": "Network design",
+      "contact": "Aurel Oastler",
+      "office": "Port Maren",
+      "budget_days": 163
+    },
+    {
+      "number": "T59-2905",
+      "customer": "Hollbruck Stahl AG",
+      "title": "Inventory targets",
+      "contact": "Nerina Eschweig",
+      "office": "Costa Verra",
+      "budget_days": 109
+    },
+    {
+      "number": "L46-2040",
+      "customer": "Kastorra Foods Ltd.",
+      "title": "Packaging study",
+      "contact": "Corvin Eschweig",
+      "office": "Port Maren",
+      "budget_days": 160
+    },
+    {
+      "number": "T61-8030",
+      "customer": "Brellwig Automotive Inc.",
+      "title": "Network design",
+      "contact": "Ronja Strandvoll",
+      "office": "Brackwede Süd",
+      "budget_days": 132
+    },
+    {
+      "number": "L62-5583",
+      "customer": "Oskandt Maschinenbau GmbH",
+      "title": "Carrier onboarding",
+      "contact": "Sanna Tarnholm",
+      "office": "Costa Verra",
+      "budget_days": 104
+    },
+    {
+      "number": "K82-5759",
+      "customer": "Oskandt Maschinenbau GmbH",
+      "title": "Freight cost audit",
+      "contact": "Magnus Belmarre",
+      "office": "Costa Verra",
+      "budget_days": 97
+    },
+    {
+      "number": "T76-1710",
+      "customer": "Marquendo Elektronik GmbH",
+      "title": "Packaging study",
+      "contact": "Mirela Halvarsen",
+      "office": "Costa Verra",
+      "budget_days": 187
+    },
+    {
+      "number": "L93-4888",
+      "customer": "Brellwig Automotive Inc.",
+      "title": "Transport tender",
+      "contact": "Leandro Tarnholm",
+      "office": "Lindenau",
+      "budget_days": 190
+    },
+    {
+      "number": "M50-7014",
+      "customer": "Quillmere Pharma plc",
+      "title": "Network design",
+      "contact": "Tibor Larkmoor",
+      "office": "Lindenau",
+      "budget_days": 200
+    },
+    {
+      "number": "M88-8468",
+      "customer": "Hollbruck Stahl AG",
+      "title": "Warehouse concept",
+      "contact": "Aurel Zornbach",
+      "office": "Brackwede Süd",
+      "budget_days": 239
+    },
+    {
+      "number": "K48-1941",
+      "customer": "Velmarin Chemie AG",
+      "title": "Warehouse concept",
+      "contact": "Ysolde Belmarre",
+      "office": "Brackwede Süd",
+      "budget_days": 11
+    },
+    {
+      "number": "L57-3053",
+      "customer": "Quillmere Pharma plc",
+      "title": "Freight cost audit",
+      "contact": "Aurel Corvanti",
+      "office": "Port Maren",
+      "budget_days": 199
+    },
+    {
+      "number": "M98-5658",
+      "customer": "Kastorra Foods Ltd.",
+      "title": "Freight cost audit",
+      "contact": "Osvald Wieselgrund",
+      "office": "Brackwede Süd",
+      "budget_days": 178
+    },
+    {
+      "number": "K35-4644",
+      "customer": "Nordhafen Spedition GmbH",
+      "title": "Freight cost audit",
+      "contact": "Dario Hundsrieder",
+      "office": "Lindenau",
+      "budget_days": 85
+    },
+    {
+      "number": "L47-9551",
+      "customer": "Kastorra Foods Ltd.",
+      "title": "Transport tender",
+      "contact": "Dario Pfeilhauer",
+      "office": "Brackwede Süd",
+      "budget_days": 160
+    },
+    {
+      "number": "T14-9583",
+      "customer": "Velmarin Chemie AG",
+      "title": "Carrier onboarding",
+      "contact": "Emeric Okonwitz",
+      "office": "Lindenau",
+      "budget_days": 70
+    },
+    {
+      "number": "K69-2239",
+      "customer": "Brellwig Automotive Inc.",
+      "title": "Warehouse concept",
+      "contact": "Jorvik Corvanti",
+      "office": "Port Maren",
+      "budget_days": 22
+    },
+    {
+      "number": "M93-5097",
+      "customer": "Oskandt Maschinenbau GmbH",
+      "title": "Inbound optimisation",
+      "contact": "Corvin Strandvoll",
+      "office": "Port Maren",
+      "budget_days": 232
+    },
+    {
+      "number": "M32-7286",
+      "customer": "Brellwig Automotive Inc.",
+      "title": "Network design",
+      "contact": "Magnus Oastler",
+      "office": "Lindenau",
+      "budget_days": 80
+    },
+    {
+      "number": "M47-8780",
+      "customer": "Kastorra Foods Ltd.",
+      "title": "Inventory targets",
+      "contact": "Wenke Pfeilhauer",
+      "office": "Costa Verra",
+      "budget_days": 191
+    },
+    {
+      "number": "L29-4260",
+      "customer": "Quillmere Pharma plc",
+      "title": "Carrier onboarding",
+      "contact": "Nerina Belmarre",
+      "office": "Port Maren",
+      "budget_days": 238
+    },
+    {
+      "number": "M25-8703",
+      "customer": "Quillmere Pharma plc",
+      "title": "Network design",
+      "contact": "Henrike Okonwitz",
+      "office": "Brackwede Süd",
+      "budget_days": 57
+    },
+    {
+      "number": "K43-4950",
+      "customer": "Hollbruck Stahl AG",
+      "title": "Packaging study",
+      "contact": "Tibor Hundsrieder",
+      "office": "Costa Verra",
+      "budget_days": 78
+    },
+    {
+      "number": "M98-5211",
+      "customer": "Marquendo Elektronik GmbH",
+      "title": "Inventory targets",
+      "contact": "Liora Wieselgrund",
+      "office": "Port Maren",
+      "budget_days": 159
+    },
+    {
+      "number": "L32-3522",
+      "customer": "Marquendo Elektronik GmbH",
+      "title": "Carrier onboarding",
+      "contact": "Ysolde Dremmling",
+      "office": "Port Maren",
+      "budget_days": 238
+    },
+    {
+      "number": "T72-2818",
+      "customer": "Velmarin Chemie AG",
+      "title": "Carrier onboarding",
+      "contact": "Sanna Dremmling",
+      "office": "Port Maren",
+      "budget_days": 168
+    },
+    {
+      "number": "L33-6872",
+      "customer": "Zephandra Textiles S.A.",
+      "title": "Network design",
+      "contact": "Magnus Belmarre",
+      "office": "Costa Verra",
+      "budget_days": 218
+    },
+    {
+      "number": "L27-7961",
+      "customer": "Marquendo Elektronik GmbH",
+      "title": "Inventory targets",
+      "contact": "Talia Pfeilhauer",
+      "office": "Port Maren",
+      "budget_days": 173
+    },
+    {
+      "number": "M59-3839",
+      "customer": "Velmarin Chemie AG",
+      "title": "Network design",
+      "contact": "Corvin Hundsrieder",
+      "office": "Brackwede Süd",
+      "budget_days": 106
+    },
+    {
+      "number": "M25-3901",
+      "customer": "Brellwig Automotive Inc.",
+      "title": "Transport tender",
+      "contact": "Leandro Strandvoll",
+      "office": "Brackwede Süd",
+      "budget_days": 67
+    },
+    {
+      "number": "K27-7892",
+      "customer": "Brellwig Automotive Inc.",
+      "title": "Transport tender",
+      "contact": "Mirela Zornbach",
+      "office": "Brackwede Süd",
+      "budget_days": 107
+    },
+    {
+      "number": "T95-8189",
+      "customer": "Hollbruck Stahl AG",
+      "title": "Freight cost audit",
+      "contact": "Aurel Belmarre",
+      "office": "Brackwede Süd",
+      "budget_days": 215
+    },
+    {
+      "number": "K33-8714",
+      "customer": "Hollbruck Stahl AG",
+      "title": "Packaging study",
+      "contact": "Dario Okonwitz",
+      "office": "Costa Verra",
+      "budget_days": 152
+    },
+    {
+      "number": "M51-6682",
+      "customer": "Marquendo Elektronik GmbH",
+      "title": "Carrier onboarding",
+      "contact": "Petra Okonwitz",
+      "office": "Port Maren",
+      "budget_days": 18
+    },
+    {
+      "number": "T68-9595",
+      "customer": "Trivanta Retail Group",
+      "title": "Inventory targets",
+      "contact": "Mirela Hundsrieder",
+      "office": "Lindenau",
+      "budget_days": 76
+    },
+    {
+      "number": "L28-7982",
+      "customer": "Velmarin Chemie AG",
+      "title": "Transport tender",
+      "contact": "Nerina Okonwitz",
+      "office": "Costa Verra",
+      "budget_days": 112
+    },
+    {
+      "number": "M90-3410",
+      "customer": "Oskandt Maschinenbau GmbH",
+      "title": "Packaging study",
+      "contact": "Dario Belmarre",
+      "office": "Brackwede Süd",
+      "budget_days": 238
+    },
+    {
+      "number": "K79-5310",
+      "customer": "Nordhafen Spedition GmbH",
+      "title": "Network design",
+      "contact": "Leandro Wieselgrund",
+      "office": "Lindenau",
+      "budget_days": 140
+    },
+    {
+      "number": "K98-7421",
+      "customer": "Quillmere Pharma plc",
+      "title": "Freight cost audit",
+      "contact": "Henrike Pfeilhauer",
+      "office": "Port Maren",
+      "budget_days": 173
+    },
+    {
+      "number": "M39-9151",
+      "customer": "Oskandt Maschinenbau GmbH",
+      "title": "Carrier onboarding",
+      "contact": "Talia Corvanti",
+      "office": "Brackwede Süd",
+      "budget_days": 155
+    },
+    {
+      "number": "T97-9826",
+      "customer": "Brellwig Automotive Inc.",
+      "title": "Transport tender",
+      "contact": "Magnus Pfeilhauer",
+      "office": "Costa Verra",
+      "budget_days": 175
+    },
+    {
+      "number": "T53-1960",
+      "customer": "Quillmere Pharma plc",
+      "title": "Packaging study",
+      "contact": "Ronja Halvarsen",
+      "office": "Lindenau",
+      "budget_days": 36
+    },
+    {
+      "number": "K31-1745",
+      "customer": "Nordhafen Spedition GmbH",
+      "title": "Route planning",
+      "contact": "Tibor Quistorf",
+      "office": "Lindenau",
+      "budget_days": 52
+    },
+    {
+      "number": "K66-3991",
+      "customer": "Quillmere Pharma plc",
+      "title": "Inbound optimisation",
+      "contact": "Liora Strandvoll",
+      "office": "Brackwede Süd",
+      "budget_days": 223
+    },
+    {
+      "number": "K18-4100",
+      "customer": "Quillmere Pharma plc",
+      "title": "Inbound optimisation",
+      "contact": "Dario Corvanti",
+      "office": "Port Maren",
+      "budget_days": 74
+    },
+    {
+      "number": "T53-2541",
+      "customer": "Brellwig Automotive Inc.",
+      "title": "Route planning",
+      "contact": "Corvin Corvanti",
+      "office": "Costa Verra",
+      "budget_days": 34
+    },
+    {
+      "number": "L13-5185",
+      "customer": "Brellwig Automotive Inc.",
+      "title": "Network design",
+      "contact": "Wenke Zornbach",
+      "office": "Brackwede Süd",
+      "budget_days": 184
+    },
+    {
+      "number": "T68-1422",
+      "customer": "Velmarin Chemie AG",
+      "title": "Transport tender",
+      "contact": "Wenke Dremmling",
+      "office": "Costa Verra",
+      "budget_days": 200
+    },
+    {
+      "number": "L80-8978",
+      "customer": "Quillmere Pharma plc",
+      "title": "Freight cost audit",
+      "contact": "Liora Halvarsen",
+      "office": "Brackwede Süd",
+      "budget_days": 69
+    },
+    {
+      "number": "T69-8774",
+      "customer": "Quillmere Pharma plc",
+      "title": "Carrier onboarding",
+      "contact": "Tibor Okonwitz",
+      "office": "Brackwede Süd",
+      "budget_days": 104
+    },
+    {
+      "number": "L97-3343",
+      "customer": "Kastorra Foods Ltd.",
+      "title": "Route planning",
+      "contact": "Aurel Zornbach",
+      "office": "Brackwede Süd",
+      "budget_days": 176
+    },
+    {
+      "number": "T59-8783",
+      "customer": "Brellwig Automotive Inc.",
+      "title": "Route planning",
+      "contact": "Henrike Tarnholm",
+      "office": "Brackwede Süd",
+      "budget_days": 185
+    },
+    {
+      "number": "L32-1963",
+      "customer": "Zephandra Textiles S.A.",
+      "title": "Route planning",
+      "contact": "Dario Wieselgrund",
+      "office": "Lindenau",
+      "budget_days": 77
+    },
+    {
+      "number": "T17-9664",
+      "customer": "Oskandt Maschinenbau GmbH",
+      "title": "Route planning",
+      "contact": "Corvin Dremmling",
+      "office": "Lindenau",
+      "budget_days": 103
+    },
+    {
+      "number": "T70-1437",
+      "customer": "Quillmere Pharma plc",
+      "title": "Carrier onboarding",
+      "contact": "Corvin Oastler",
+      "office": "Lindenau",
+      "budget_days": 74
+    },
+    {
+      "number": "M33-9881",
+      "customer": "Velmarin Chemie AG",
+      "title": "Inbound optimisation",
+      "contact": "Petra Dremmling",
+      "office": "Brackwede Süd",
+      "budget_days": 23
+    },
+    {
+      "number": "K58-2395",
+      "customer": "Kastorra Foods Ltd.",
+      "title": "Transport tender",
+      "contact": "Leandro Quistorf",
+      "office": "Lindenau",
+      "budget_days": 179
+    },
+    {
+      "number": "T81-9753",
+      "customer": "Marquendo Elektronik GmbH",
+      "title": "Carrier onboarding",
+      "contact": "Henrike Tarnholm",
+      "office": "Costa Verra",
+      "budget_days": 131
+    },
+    {
+      "number": "T22-9021",
+      "customer": "Velmarin Chemie AG",
+      "title": "Carrier onboarding",
+      "contact": "Talia Hundsrieder",
+      "office": "Port Maren",
+      "budget_days": 143
+    },
+    {
+      "number": "T14-2352",
+      "customer": "Hollbruck Stahl AG",
+      "title": "Inventory targets",
+      "contact": "Henrike Halvarsen",
+      "office": "Costa Verra",
+      "budget_days": 158
+    },
+    {
+      "number": "M61-2584",
+      "customer": "Nordhafen Spedition GmbH",
+      "title": "Inventory targets",
+      "contact": "Corvin Pfeilhauer",
+      "office": "Lindenau",
+      "budget_days": 165
+    },
+    {
+      "number": "L14-6818",
+      "customer": "Oskandt Maschinenbau GmbH",
+      "title": "Warehouse concept",
+      "contact": "Wenke Okonwitz",
+      "office": "Brackwede Süd",
+      "budget_days": 132
+    },
+    {
+      "number": "M30-6408",
+      "customer": "Kastorra Foods Ltd.",
+      "title": "Transport tender",
+      "contact": "Petra Hundsrieder",
+      "office": "Lindenau",
+      "budget_days": 117
+    },
+    {
+      "number": "T67-6479",
+      "customer": "Oskandt Maschinenbau GmbH",
+      "title": "Inbound optimisation",
+      "contact": "Wenke Corvanti",
+      "office": "Port Maren",
+      "budget_days": 58
+    },
+    {
+      "number": "L55-9638",
+      "customer": "Kastorra Foods Ltd.",
+      "title": "Network design",
+      "contact": "Liora Larkmoor",
+      "office": "Costa Verra",
+      "budget_days": 92
+    },
+    {
+      "number": "T29-5924",
+      "customer": "Oskandt Maschinenbau GmbH",
+      "title": "Packaging study",
+      "contact": "Ysolde Eschweig",
+      "office": "Costa Verra",
+      "budget_days": 200
+    },
+    {
+      "number": "T23-9379",
+      "customer": "Kastorra Foods Ltd.",
+      "title": "Packaging study",
+      "contact": "Osvald Eschweig",
+      "office": "Costa Verra",
+      "budget_days": 175
+    },
+    {
+      "number": "M30-7967",
+      "customer": "Oskandt Maschinenbau GmbH",
+      "title": "Warehouse concept",
+      "contact": "Wenke Okonwitz",
+      "office": "Port Maren",
+      "budget_days": 179
+    },
+    {
+      "number": "K43-9177",
+      "customer": "Marquendo Elektronik GmbH",
+      "title": "Transport tender",
+      "contact": "Aurel Halvarsen",
+      "office": "Costa Verra",
+      "budget_days": 91
+    },
+    {
+      "number": "M20-9675",
+      "customer": "Nordhafen Spedition GmbH",
+      "title": "Control tower rollout",
+      "contact": "Ysolde Belmarre",
+      "office": "Brackwede Süd",
+      "budget_days": 10
+    },
+    {
+      "number": "L56-3404",
+      "customer": "Hollbruck Stahl AG",
+      "title": "Transport tender",
+      "contact": "Ronja Belmarre",
+      "office": "Brackwede Süd",
+      "budget_days": 81
+    },
+    {
+      "number": "L62-2123",
+      "customer": "Marquendo Elektronik GmbH",
+      "title": "Inbound optimisation",
+      "contact": "Osvald Tarnholm",
+      "office": "Port Maren",
+      "budget_days": 214
+    },
+    {
+      "number": "T22-1199",
+      "customer": "Hollbruck Stahl AG",
+      "title": "Inbound optimisation",
+      "contact": "Liora Zornbach",
+      "office": "Lindenau",
+      "budget_days": 216
+    },
+    {
+      "number": "T67-7932",
+      "customer": "Velmarin Chemie AG",
+      "title": "Control tower rollout",
+      "contact": "Emeric Quistorf",
+      "office": "Port Maren",
+      "budget_days": 204
+    },
+    {
+      "number": "K64-2405",
+      "customer": "Marquendo Elektronik GmbH",
+      "title": "Packaging study",
+      "contact": "Henrike Dremmling",
+      "office": "Costa Verra",
+      "budget_days": 138
+    },
+    {
+      "number": "M70-2878",
+      "customer": "Hollbruck Stahl AG",
+      "title": "Warehouse concept",
+      "contact": "Sanna Vandermolt",
+      "office": "Lindenau",
+      "budget_days": 87
+    },
+    {
+      "number": "K45-1875",
+      "customer": "Marquendo Elektronik GmbH",
+      "title": "Network design",
+      "contact": "Sanna Corvanti",
+      "office": "Lindenau",
+      "budget_days": 83
+    },
+    {
+      "number": "M19-8228",
+      "customer": "Quillmere Pharma plc",
+      "title": "Warehouse concept",
+      "contact": "Bertil Tarnholm",
+      "office": "Port Maren",
+      "budget_days": 162
+    },
+    {
+      "number": "L75-4931",
+      "customer": "Kastorra Foods Ltd.",
+      "title": "Packaging study",
+      "contact": "Magnus Hundsrieder",
+      "office": "Port Maren",
+      "budget_days": 207
+    },
+    {
+      "number": "K82-3358",
+      "customer": "Quillmere Pharma plc",
+      "title": "Control tower rollout",
+      "contact": "Ysolde Strandvoll",
+      "office": "Brackwede Süd",
+      "budget_days": 26
+    },
+    {
+      "number": "K67-3856",
+      "customer": "Oskandt Maschinenbau GmbH",
+      "title": "Inventory targets",
+      "contact": "Leandro Pfeilhauer",
+      "office": "Costa Verra",
+      "budget_days": 104
+    },
+    {
+      "number": "M92-6422",
+      "customer": "Oskandt Maschinenbau GmbH",
+      "title": "Freight cost audit",
+      "contact": "Nerina Halvarsen",
+      "office": "Costa Verra",
+      "budget_days": 34
+    },
+    {
+      "number": "M44-2956",
+      "customer": "Trivanta Retail Group",
+      "title": "Control tower rollout",
+      "contact": "Magnus Oastler",
+      "office": "Brackwede Süd",
+      "budget_days": 11
+    },
+    {
+      "number": "M94-8104",
+      "customer": "Oskandt Maschinenbau GmbH",
+      "title": "Control tower rollout",
+      "contact": "Osvald Vandermolt",
+      "office": "Brackwede Süd",
+      "budget_days": 53
+    },
+    {
+      "number": "K32-3578",
+      "customer": "Hollbruck Stahl AG",
+      "title": "Route planning",
+      "contact": "Nerina Oastler",
+      "office": "Brackwede Süd",
+      "budget_days": 22
+    },
+    {
+      "number": "M17-4554",
+      "customer": "Velmarin Chemie AG",
+      "title": "Warehouse concept",
+      "contact": "Osvald Okonwitz",
+      "office": "Port Maren",
+      "budget_days": 18
+    },
+    {
+      "number": "M54-8279",
+      "customer": "Hollbruck Stahl AG",
+      "title": "Route planning",
+      "contact": "Osvald Tarnholm",
+      "office": "Costa Verra",
+      "budget_days": 52
+    },
+    {
+      "number": "M24-8304",
+      "customer": "Brellwig Automotive Inc.",
+      "title": "Packaging study",
+      "contact": "Osvald Pfeilhauer",
+      "office": "Brackwede Süd",
+      "budget_days": 151
+    },
+    {
+      "number": "M73-2265",
+      "customer": "Velmarin Chemie AG",
+      "title": "Inventory targets",
+      "contact": "Tibor Pfeilhauer",
+      "office": "Lindenau",
+      "budget_days": 58
+    },
+    {
+      "number": "K75-6206",
+      "customer": "Oskandt Maschinenbau GmbH",
+      "title": "Inbound optimisation",
+      "contact": "Corvin Dremmling",
+      "office": "Brackwede Süd",
+      "budget_days": 34
+    },
+    {
+      "number": "M78-8698",
+      "customer": "Oskandt Maschinenbau GmbH",
+      "title": "Packaging study",
+      "contact": "Jorvik Vandermolt",
+      "office": "Lindenau",
+      "budget_days": 40
+    },
+    {
+      "number": "K23-4683",
+      "customer": "Quillmere Pharma plc",
+      "title": "Inbound optimisation",
+      "contact": "Tibor Wieselgrund",
+      "office": "Brackwede Süd",
+      "budget_days": 75
+    },
+    {
+      "number": "K70-8598",
+      "customer": "Nordhafen Spedition GmbH",
+      "title": "Transport tender",
+      "contact": "Henrike Tarnholm",
+      "office": "Lindenau",
+      "budget_days": 170
+    },
+    {
+      "number": "L83-9697",
+      "customer": "Marquendo Elektronik GmbH",
+      "title": "Inbound optimisation",
+      "contact": "Corvin Tarnholm",
+      "office": "Port Maren",
+      "budget_days": 213
+    },
+    {
+      "number": "L48-3429",
+      "customer": "Velmarin Chemie AG",
+      "title": "Inbound optimisation",
+      "contact": "Petra Strandvoll",
+      "office": "Costa Verra",
+      "budget_days": 75
+    },
+    {
+      "number": "T97-8387",
+      "customer": "Oskandt Maschinenbau GmbH",
+      "title": "Freight cost audit",
+      "contact": "Dario Oastler",
+      "office": "Brackwede Süd",
+      "budget_days": 203
+    },
+    {
+      "number": "M36-9138",
+      "customer": "Zephandra Textiles S.A.",
+      "title": "Warehouse concept",
+      "contact": "Corvin Belmarre",
+      "office": "Costa Verra",
+      "budget_days": 182
+    },
+    {
+      "number": "L85-4090",
+      "customer": "Kastorra Foods Ltd.",
+      "title": "Route planning",
+      "contact": "Emeric Strandvoll",
+      "office": "Costa Verra",
+      "budget_days": 153
+    },
+    {
+      "number": "M67-2618",
+      "customer": "Trivanta Retail Group",
+      "title": "Inventory targets",
+      "contact": "Magnus Halvarsen",
+      "office": "Costa Verra",
+      "budget_days": 30
+    },
+    {
+      "number": "K18-5944",
+      "customer": "Velmarin Chemie AG",
+      "title": "Network design",
+      "contact": "Dario Halvarsen",
+      "office": "Brackwede Süd",
+      "budget_days": 64
+    },
+    {
+      "number": "T47-4489",
+      "customer": "Trivanta Retail Group",
+      "title": "Inventory targets",
+      "contact": "Aurel Eschweig",
+      "office": "Lindenau",
+      "budget_days": 153
+    },
+    {
+      "number": "M61-3268",
+      "customer": "Trivanta Retail Group",
+      "title": "Freight cost audit",
+      "contact": "Emeric Oastler",
+      "office": "Lindenau",
+      "budget_days": 160
+    },
+    {
+      "number": "L82-3541",
+      "customer": "Marquendo Elektronik GmbH",
+      "title": "Packaging study",
+      "contact": "Osvald Tarnholm",
+      "office": "Port Maren",
+      "budget_days": 108
+    },
+    {
+      "number": "L76-7229",
+      "customer": "Quillmere Pharma plc",
+      "title": "Inventory targets",
+      "contact": "Henrike Larkmoor",
+      "office": "Costa Verra",
+      "budget_days": 88
+    },
+    {
+      "number": "K74-8596",
+      "customer": "Trivanta Retail Group",
+      "title": "Inbound optimisation",
+      "contact": "Ronja Wieselgrund",
+      "office": "Port Maren",
+      "budget_days": 96
+    },
+    {
+      "number": "L35-3346",
+      "customer": "Oskandt Maschinenbau GmbH",
+      "title": "Carrier onboarding",
+      "contact": "Liora Halvarsen",
+      "office": "Brackwede Süd",
+      "budget_days": 100
+    },
+    {
+      "number": "M46-2574",
+      "customer": "Zephandra Textiles S.A.",
+      "title": "Inbound optimisation",
+      "contact": "Emeric Zornbach",
+      "office": "Brackwede Süd",
+      "budget_days": 75
+    },
+    {
+      "number": "M62-5381",
+      "customer": "Kastorra Foods Ltd.",
+      "title": "Network design",
+      "contact": "Osvald Corvanti",
+      "office": "Lindenau",
+      "budget_days": 75
+    },
+    {
+      "number": "T81-5196",
+      "customer": "Nordhafen Spedition GmbH",
+      "title": "Control tower rollout",
+      "contact": "Sanna Larkmoor",
+      "office": "Port Maren",
+      "budget_days": 66
+    },
+    {
+      "number": "M46-8134",
+      "customer": "Velmarin Chemie AG",
+      "title": "Control tower rollout",
+      "contact": "Jorvik Strandvoll",
+      "office": "Costa Verra",
+      "budget_days": 112
+    },
+    {
+      "number": "M95-4737",
+      "customer": "Quillmere Pharma plc",
+      "title": "Carrier onboarding",
+      "contact": "Sanna Vandermolt",
+      "office": "Costa Verra",
+      "budget_days": 137
+    },
+    {
+      "number": "M66-5216",
+      "customer": "Hollbruck Stahl AG",
+      "title": "Carrier onboarding",
+      "contact": "Wenke Vandermolt",
+      "office": "Lindenau",
+      "budget_days": 200
+    },
+    {
+      "number": "T94-6402",
+      "customer": "Kastorra Foods Ltd.",
+      "title": "Freight cost audit",
+      "contact": "Osvald Hundsrieder",
+      "office": "Lindenau",
+      "budget_days": 50
+    },
+    {
+      "number": "T74-6281",
+      "customer": "Nordhafen Spedition GmbH",
+      "title": "Route planning",
+      "contact": "Corvin Pfeilhauer",
+      "office": "Costa Verra",
+      "budget_days": 234
+    },
+    {
+      "number": "T70-5611",
+      "customer": "Hollbruck Stahl AG",
+      "title": "Warehouse concept",
+      "contact": "Sanna Quistorf",
+      "office": "Lindenau",
+      "budget_days": 175
+    },
+    {
+      "number": "L86-6152",
+      "customer": "Quillmere Pharma plc",
+      "title": "Inventory targets",
+      "contact": "Liora Belmarre",
+      "office": "Brackwede Süd",
+      "budget_days": 160
+    },
+    {
+      "number": "M57-3709",
+      "customer": "Oskandt Maschinenbau GmbH",
+      "title": "Control tower rollout",
+      "contact": "Wenke Quistorf",
+      "office": "Costa Verra",
+      "budget_days": 79
+    },
+    {
+      "number": "T58-7491",
+      "customer": "Hollbruck Stahl AG",
+      "title": "Route planning",
+      "contact": "Jorvik Dremmling",
+      "office": "Costa Verra",
+      "budget_days": 188
+    },
+    {
+      "number": "M35-2512",
+      "customer": "Trivanta Retail Group",
+      "title": "Packaging study",
+      "contact": "Ronja Halvarsen",
+      "office": "Port Maren",
+      "budget_days": 178
+    },
+    {
+      "number": "T60-5901",
+      "customer": "Trivanta Retail Group",
+      "title": "Freight cost audit",
+      "contact": "Mirela Okonwitz",
+      "office": "Port Maren",
+      "budget_days": 118
+    },
+    {
+      "number": "K73-4487",
+      "customer": "Quillmere Pharma plc",
+      "title": "Control tower rollout",
+      "contact": "Emeric Quistorf",
+      "office": "Lindenau",
+      "budget_days": 162
+    },
+    {
+      "number": "L35-3349",
+      "customer": "Quillmere Pharma plc",
+      "title": "Packaging study",
+      "contact": "Leandro Zornbach",
+      "office": "Brackwede Süd",
+      "budget_days": 95
+    },
+    {
+      "number": "M25-4532",
+      "customer": "Trivanta Retail Group",
+      "title": "Carrier onboarding",
+      "contact": "Mirela Oastler",
+      "office": "Costa Verra",
+      "budget_days": 169
+    },
+    {
+      "number": "T26-6348",
+      "customer": "Zephandra Textiles S.A.",
+      "title": "Freight cost audit",
+      "contact": "Osvald Corvanti",
+      "office": "Costa Verra",
+      "budget_days": 42
+    },
+    {
+      "number": "M61-6691",
+      "customer": "Marquendo Elektronik GmbH",
+      "title": "Inbound optimisation",
+      "contact": "Magnus Halvarsen",
+      "office": "Port Maren",
+      "budget_days": 217
+    },
+    {
+      "number": "L98-6332",
+      "customer": "Kastorra Foods Ltd.",
+      "title": "Control tower rollout",
+      "contact": "Emeric Oastler",
+      "office": "Lindenau",
+      "budget_days": 16
+    },
+    {
+      "number": "T18-4626",
+      "customer": "Kastorra Foods Ltd.",
+      "title": "Freight cost audit",
+      "contact": "Talia Strandvoll",
+      "office": "Costa Verra",
+      "budget_days": 140
+    },
+    {
+      "number": "T82-2923",
+      "customer": "Zephandra Textiles S.A.",
+      "title": "Inbound optimisation",
+      "contact": "Leandro Belmarre",
+      "office": "Costa Verra",
+      "budget_days": 181
+    },
+    {
+      "number": "M21-2083",
+      "customer": "Kastorra Foods Ltd.",
+      "title": "Control tower rollout",
+      "contact": "Talia Wieselgrund",
+      "office": "Lindenau",
+      "budget_days": 200
+    },
+    {
+      "number": "M17-9848",
+      "customer": "Oskandt Maschinenbau GmbH",
+      "title": "Warehouse concept",
+      "contact": "Talia Strandvoll",
+      "office": "Lindenau",
+      "budget_days": 169
+    },
+    {
+      "number": "M38-3793",
+      "customer": "Quillmere Pharma plc",
+      "title": "Packaging study",
+      "contact": "Dario Tarnholm",
+      "office": "Costa Verra",
+      "budget_days": 170
+    },
+    {
+      "number": "K17-2592",
+      "customer": "Hollbruck Stahl AG",
+      "title": "Warehouse concept",
+      "contact": "Ysolde Halvarsen",
+      "office": "Brackwede Süd",
+      "budget_days": 48
+    },
+    {
+      "number": "K30-9093",
+      "customer": "Oskandt Maschinenbau GmbH",
+      "title": "Freight cost audit",
+      "contact": "Dario Dremmling",
+      "office": "Lindenau",
+      "budget_days": 52
+    },
+    {
+      "number": "L24-2763",
+      "customer": "Oskandt Maschinenbau GmbH",
+      "title": "Network design",
+      "contact": "Petra Eschweig",
+      "office": "Brackwede Süd",
+      "budget_days": 220
+    },
+    {
+      "number": "T79-6048",
+      "customer": "Kastorra Foods Ltd.",
+      "title": "Inventory targets",
+      "contact": "Magnus Dremmling",
+      "office": "Brackwede Süd",
+      "budget_days": 115
+    },
+    {
+      "number": "L27-5194",
+      "customer": "Quillmere Pharma plc",
+      "title": "Freight cost audit",
+      "contact": "Liora Eschweig",
+      "office": "Brackwede Süd",
+      "budget_days": 220
+    },
+    {
+      "number": "T39-6637",
+      "customer": "Hollbruck Stahl AG",
+      "title": "Inbound optimisation",
+      "contact": "Dario Eschweig",
+      "office": "Port Maren",
+      "budget_days": 142
+    }
+  ]
+}

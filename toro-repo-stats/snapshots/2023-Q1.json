@@ -1,0 +1,172 @@
+{
+  "projects": [
+    {
+      "number": "M69-9334",
+      "customer": "Velmarin Chemie AG",
+      "title": "Network design",
+      "contact": "Mirela Vandermolt",
+      "office": "Costa Verra",
+      "budget_days": 235
+    },
+    {
+      "number": "M89-8954",
+      "customer": "Nordhafen Spedition GmbH",
+      "title": "Route planning",
+      "contact": "Ronja Hundsrieder",
+      "office": "Lindenau",
+      "budget_days": 138
+    },
+    {
+      "number": "M34-1196",
+      "customer": "Hollbruck Stahl AG",
+      "title": "Network design",
+      "contact": "Mirela Pfeilhauer",
+      "office": "Lindenau",
+      "budget_days": 115
+    },
+    {
+      "number": "L51-6256",
+      "customer": "Hollbruck Stahl AG",
+      "title": "Freight cost audit",
+      "contact": "Emeric Eschweig",
+      "office": "Costa Verra",
+      "budget_days": 112
+    },
+    {
+      "number": "T27-4817",
+      "customer": "Hollbruck Stahl AG",
+      "title": "Network design",
+      "contact": "Jorvik Oastler",
+      "office": "Brackwede Süd",
+      "budget_days": 81
+    },
+    {
+      "number": "L17-4477",
+      "customer": "Velmarin Chemie AG",
+      "title": "Packaging study",
+      "contact": "Talia Strandvoll",
+      "office": "Costa Verra",
+      "budget_days": 179
+    },
+    {
+      "number": "L27-1999",
+      "customer": "Oskandt Maschinenbau GmbH",
+      "title": "Packaging study",
+      "contact": "Liora Zornbach",
+      "office": "Port Maren",
+      "budget_days": 227
+    },
+    {
+      "number": "M89-9112",
+      "customer": "Oskandt Maschinenbau GmbH",
+      "title": "Packaging study",
+      "contact": "Bertil Corvanti",
+      "office": "Port Maren",
+      "budget_days": 128
+    },
+    {
+      "number": "K86-3731",
+      "customer": "Quillmere Pharma plc",
+      "title": "Transport tender",
+      "contact": "Wenke Quistorf",
+      "office": "Lindenau",
+      "budget_days": 189
+    },
+    {
+      "number": "T27-2801",
+      "customer": "Zephandra Textiles S.A.",
+      "title": "Transport tender",
+      "contact": "Wenke Wieselgrund",
+      "office": "Costa Verra",
+      "budget_days": 169
+    },
+    {
+      "number": "M31-8188",
+      "customer": "Kastorra Foods Ltd.",
+      "title": "Inventory targets",
+      "contact": "Liora Okonwitz",
+      "office": "Brackwede Süd",
+      "budget_days": 170
+    },
+    {
+      "number": "T62-6933",
+      "customer": "Kastorra Foods Ltd.",
+      "title": "Packaging study",
+      "contact": "Ronja Vandermolt",
+      "office": "Lindenau",
+      "budget_days": 203
+    },
+    {
+      "number": "L16-4108",
+      "customer": "Oskandt Maschinenbau GmbH",
+      "title": "Carrier onboarding",
+      "contact": "Wenke Belmarre",
+      "office": "Brackwede Süd",
+      "budget_days": 159
+    },
+    {
+      "number": "L77-8903",
+      "customer": "Kastorra Foods Ltd.",
+      "title": "Inbound optimisation",
+      "contact": "Bertil Strandvoll",
+      "office": "Lindenau",
+      "budget_days": 109
+    },
+    {
+      "number": "T31-3242",
+      "customer": "Quillmere Pharma plc",
+      "title": "Freight cost audit",
+      "contact": "Henrike Pfeilhauer",
+      "office": "Lindenau",
+      "budget_days": 176
+    },
+    {
+      "number": "T36-4959",
+      "customer": "Hollbruck Stahl AG",
+      "title": "Freight cost audit",
+      "contact": "Aurel Belmarre",
+      "office": "Port Maren",
+      "budget_days": 195
+    },
+    {
+      "number": "T84-2088",
+      "customer": "Kastorra Foods Ltd.",
+      "title": "Carrier onboarding",
+      "contact": "Dario Belmarre",
+      "office": "Costa Verra",
+      "budget_days": 218
+    },
+    {
+      "number": "L71-7653",
+      "customer": "Trivanta Retail Group",
+      "title": "Warehouse concept",
+      "contact": "Dario Strandvoll",
+      "office": "Port Maren",
+      "budget_days": 150
+    },
+    {
+      "number": "T26-9987",
+      "customer": "Kastorra Foods Ltd.",
+      "title": "Route planning",
+      "contact": "Sanna Pfeilhauer",
+      "office": "Lindenau",
+      "budget_days": 195
+    },
+    {
+      "number": "T40-5827",
+      "customer": "Kastorra Foods Ltd.",
+      "title": "Network design",
+      "contact": "Wenke Okonwitz",
+      "office": "Lindenau",
+      "budget_days": 58
+    },
+    {
+      "number": "M58-9534",
+      "customer": "Trivanta Retail Group",
+      "title": "Network design",
+      "contact": "Osvald Quistorf",
+      "office": "Port Maren",
+      "budget_days": 54
+    }
+  ]
+}
